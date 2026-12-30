@@ -13,10 +13,9 @@ This is the **scalar baseline**: one core, one number at a time, nothing cached.
 It is slow on purpose. It is correct, it is measured, and it is the reference
 that every later optimization has to beat without changing the answers.
 
-The project follows Rivaan Ranawat's course
-[How AI Inference Works (By Building an LLM Engine)](https://www.youtube.com/watch?v=ASsL_czEuLA)
-up to its scalar engine. **[docs/walkthrough.md](docs/walkthrough.md) explains
-each step**, with links to the matching moments in the video.
+I built it to understand what happens inside an inference engine.
+**[docs/walkthrough.md](docs/walkthrough.md) explains each step**, with links to
+the code.
 
 ## Results
 
@@ -80,9 +79,8 @@ scalar one and checked against it.
 
 ## Credits
 
-- [Course](https://www.youtube.com/watch?v=ASsL_czEuLA) and
-  [reference repository](https://github.com/RivaanRanawat/cpuinfer) by Rivaan
-  Ranawat. The roadmap is theirs; the code here is a separate implementation.
+- [cpuinfer](https://github.com/RivaanRanawat/cpuinfer) by Rivaan Ranawat was a
+  reference. The code here is a separate implementation.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT) reads the GGUF header,
   tokenizes, and converts the model.
 - [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) (Apache 2.0) by the Qwen
